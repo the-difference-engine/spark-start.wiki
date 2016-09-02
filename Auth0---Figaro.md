@@ -1,7 +1,7 @@
 - Add figaro gem
 - Run "bundle"
 - Run $ bundle exec figaro install
-_This creates a commented config/application.yml file and adds it to your .gitignore. Add your own configuration to this file and you're done!__
+- This creates a commented config/application.yml file and adds it to your .gitignore. Add your own configuration to this file and you're done!__
 
 config/application.yml
 ```
